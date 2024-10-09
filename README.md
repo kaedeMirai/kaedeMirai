@@ -1,4 +1,4 @@
-### Hi there, I'm Marat
+### Hi there, I'm Dima
 
 ##
  - I am a Python Backend Developer
