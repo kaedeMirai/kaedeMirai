@@ -68,6 +68,14 @@ I build production-ready ML systems: from data processing and model training to 
 
 ---
 
+## Featured projects
+
+- **RAG Knowledge Assistant** — document ingestion, embeddings, vector search and LLM answer generation
+- **YOLOv8 Detection API** — FastAPI service for image/object detection
+- **ML Inference Service Template** — production-style template for serving ML models
+
+---
+
 ## Contacts
 
 [![Telegram](https://img.shields.io/badge/telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Mt_Av)
