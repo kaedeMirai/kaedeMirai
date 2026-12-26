@@ -1,4 +1,4 @@
-<p align="center">
+<p align="right">
   <img src="./assets/deep-field.svg" width="100%" alt="DEEP FIELD — a journey through real astronomical images">
 </p>
 
