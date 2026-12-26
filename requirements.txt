@@ -1,2 +1,2 @@
-numpy==2.3.5
-Pillow==11.3.0
+numpy>=1.26,<3
+Pillow>=10.3,<14
