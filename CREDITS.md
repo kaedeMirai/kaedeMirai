@@ -1,6 +1,6 @@
 # DEEP FIELD — observations and credits
 
-The animation is an artistic montage of real 2026 releases. Images are cropped, reframed, layered, slightly vignetted and crossfaded. Parallax is an artistic separation of luminous details, not a reconstruction of actual distances or telescope motion. No generated astronomical imagery.
+The animation is an artistic montage of real 2026 releases. Images are cropped, reframed, layered, feathered and crossfaded. Parallax uses a moving overlay of compact luminous details sampled from COSMOS, not a reconstruction of actual distances or telescope motion. No generated astronomical imagery.
 
 ## 1 · COSMOS Field (NIRCam clean image)
 - Release: 28 January 2026.
