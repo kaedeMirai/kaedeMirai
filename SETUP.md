@@ -1,3 +1,1 @@
-В репозиторий kaedeMirai/kaedeMirai скопируй README.md, CREDITS.md и папку assets. Если менял старый README, сохрани свою версию. Стиль Stylus из предыдущей версии лучше отключить для просмотра нового баннера.
-
-Для пересборки из папки проекта выполни python -m pip install Pillow numpy и python build.py. Все фотографии в sources. Время цикла — 150 секунд. Проверить анимацию можно в браузере. В профиле при ширине окна до 700 px README выбирает SVG с увеличенными подписями. Старые GIF и WebP не нужны.
+Copy README.md, CREDITS.md and assets/ to your profile repository root. To regenerate both SVGs locally, keep sources/ and build.py, install Pillow with python -m pip install Pillow and run python build.py.

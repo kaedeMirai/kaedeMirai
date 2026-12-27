@@ -1,6 +1,6 @@
 # DEEP FIELD — observations and credits
 
-The animation combines photographs from the 2026 releases listed below. Cropped galaxies have been repositioned, repeated and animated in simulated depth. NGC 602 is tinted violet. Foreground points, a lens-like ring, a flare and a comet are decorative effects. This is an artistic montage.
+The animation uses four photographic releases with reframing, slow zoom, crossfades, feathered edges and a gradient behind the captions. No synthetic stars were added.
 
 ## 1 · COSMOS Field (NIRCam clean image)
 - Release: 28 January 2026.
