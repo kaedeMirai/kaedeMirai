@@ -44,13 +44,14 @@ for mobile in (False, True):
         if mobile:
             import textwrap
             credit = [s for row in credit for s in textwrap.wrap(row,45)]
-        baseline = h - (96 if mobile else 92)
-        y = baseline-(len(credit)-1)*(28 if mobile else 23)
-        text = f'<text x="{x}" y="{y-65}" fill="#b9d8fa" font-size="{23 if mobile else 18}" letter-spacing="4">{scope}</text>'
-        text += f'<text x="{x}" y="{y-25}" font-size="38" font-weight="400">{title}</text>'
+        step = 32 if mobile else 26
+        baseline = h - (84 if mobile else 78)
+        y = baseline - (len(credit) - 1) * step
+        text = f'<text x="{x}" y="{y - 62}" fill="#b9d8fa" font-size="{20 if mobile else 16}" letter-spacing="4">{scope}</text>'
+        text += f'<text x="{x}" y="{y - 26}" font-size="{42 if mobile else 38}" font-weight="400">{title}</text>'
         for line in credit:
-            text += f'<text x="{x}" y="{y}" font-size="{28 if mobile else 22}">{line}</text>'
-            y += 35 if mobile else 31
+            text += f'<text x="{x}" y="{y}" font-size="{26 if mobile else 21}">{line}</text>'
+            y += step
         if i==0:
             op = animation('1;1;0;0;1;1','0;.192;.213;.963;.986;1')
         else:
