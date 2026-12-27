@@ -46,7 +46,7 @@ for mobile in (False, True):
             credit = [s for row in credit for s in textwrap.wrap(row,45)]
         baseline = h - (96 if mobile else 92)
         y = baseline-(len(credit)-1)*(28 if mobile else 23)
-        text = f'<text x="{x}" y="{y-65}" fill="#b9d8fa" font-size="{23 if mobile else 18}" letter-spacing="4">{scope}</text>'
+        text = f'<text x="{x}" y="{y-45}" fill="#b9d8fa" font-size="{23 if mobile else 18}" letter-spacing="4">{scope}</text>'
         text += f'<text x="{x}" y="{y-25}" font-size="64" font-weight="400">{title}</text>'
         for line in credit:
             text += f'<text x="{x}" y="{y}" font-size="{28 if mobile else 22}">{line}</text>'
