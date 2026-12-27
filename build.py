@@ -46,10 +46,10 @@ for mobile in (False, True):
             credit = [s for row in credit for s in textwrap.wrap(row,45)]
         baseline = h - (96 if mobile else 92)
         y = baseline-(len(credit)-1)*(35 if mobile else 31)
-        text = f'<text x="{x}" y="{y-65}" fill="#b9d8fa" font-size="{23 if mobile else 18}" letter-spacing="4">{scope}</text>'
-        text += f'<text x="{x}" y="{y-24}" font-size="38" font-weight="400">{title}</text>'
+        text = f'<text x="{x}" y="{y-65}" fill="#b9d8fa" font-size="{18 if mobile else 14}" letter-spacing="4">{scope}</text>'
+        text += f'<text x="{x}" y="{y-24}" font-size="18" font-weight="400">{title}</text>'
         for line in credit:
-            text += f'<text x="{x}" y="{y}" font-size="{28 if mobile else 22}">{line}</text>'
+            text += f'<text x="{x}" y="{y}" font-size="{18 if mobile else 14}">{line}</text>'
             y += 35 if mobile else 31
         if i==0:
             op = animation('1;1;0;0;1;1','0;.192;.213;.963;.986;1')
